@@ -146,7 +146,7 @@ Compactador/
 
 ## License
 
-This project is provided as-is for local use and personal workflows. If you are publishing or distributing it publicly, check the repository license before using it in a formal project environment.
+[PolyForm Noncommercial 1.0.0](LICENSE.md): free to use, study and modify for noncommercial purposes. Commercial use or resale is not allowed without permission.
 
 ## Summary
 
